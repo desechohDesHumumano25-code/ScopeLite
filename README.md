@@ -13,7 +13,7 @@ ScopeLite es una lupa circular para el escritorio de Windows. Con la configuraci
 
 La prueba en Windows confirmó la aparición y el cierre de la lupa con F2. Los ajustes se guardan en `ScopeLite.ini`. Si Windows impide ejecutar el archivo, no desactives sus protecciones.
 
-El ejecutable disponible es el original probado, no una compilación nueva. El código disponible requiere la cabecera original `sharpcore.h` para volver a compilarlo.
+El ejecutable disponible es el original probado, no una compilación nueva. El código fuente no está publicado en este repositorio: para recompilarlo falta la cabecera original `sharpcore.h`.
 
 ## English
 
@@ -26,6 +26,6 @@ ScopeLite is a circular magnifier for the Windows desktop. With the included set
 
 The Windows test confirmed that the magnifier appears and hides with F2. Settings are stored in `ScopeLite.ini`. If Windows blocks the executable, do not disable its protections.
 
-The available executable is the tested original, not a new build. Rebuilding the available source requires the original `sharpcore.h` header.
+The available executable is the tested original, not a new build. The source code is not published in this repository: rebuilding it requires the original `sharpcore.h` header, which is missing.
 
 SHA-256 (ZIP): `079ce5ecab29df5f373d50cec27debe42caa33235d7efce972ed38e5aaf93297`

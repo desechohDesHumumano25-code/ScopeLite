@@ -29,3 +29,9 @@ The Windows test confirmed that the magnifier appears and hides with F2. Setting
 The available executable is the tested original, not a new build. The source code is not published in this repository: rebuilding it requires the original `sharpcore.h` header, which is missing.
 
 SHA-256 (ZIP): `079ce5ecab29df5f373d50cec27debe42caa33235d7efce972ed38e5aaf93297`
+
+## Licencia / License
+
+[PolyForm Noncommercial 1.0.0](LICENSE). Puedes usar, modificar y compartir ScopeLite sin fines comerciales, conservando la línea `Required Notice` que nombra a Sax.
+
+You may use, change and share ScopeLite for noncommercial purposes, keeping the `Required Notice` line that credits Sax.
